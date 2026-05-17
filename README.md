@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Su 👋
 
-<!--
-**sugogebakan/sugogebakan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Cybersecurity Graduate  
+🔐 Interested in cybersecurity, networking, and secure systems  
+💻 Building hands-on security projects  
+🐧 Linux enthusiast  
+📍 Ankara, Türkiye
 
-Here are some ideas to get you started:
+## Technologies & Tools
+- Linux
+- Git & GitHub
+- C#
+- SQL
+- Networking
+- Cybersecurity Fundamentals
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Working On
+- Security-focused projects
+- Backend development
+- Advanced cybersecurity concepts
+
+
